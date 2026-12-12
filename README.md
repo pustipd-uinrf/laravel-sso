@@ -1,6 +1,6 @@
 # `pustipd/laravel-sso` — SDK Laravel SSO V2 UIN Raden Fatah Palembang
 
-Library resmi Laravel (`10.x`, `11.x`, `12.x`) untuk integrasi **Single Sign-On (SSO V2) UIN Raden Fatah Palembang** (`https://sso.radenfatah.ac.id`) berbasis standar **OAuth 2.0 + OpenID Connect (OIDC) + PKCE (`S256`)**, lengkap dengan **JWKS Verification**, **Refresh Token Rotation**, **RP-Initiated Global Logout**, **MFA Guard**, serta **App-to-App REST API Client**.
+Library resmi Laravel (`10.x`, `11.x`, `12.x`, `13.x`) untuk integrasi **Single Sign-On (SSO V2) UIN Raden Fatah Palembang** (`https://sso.radenfatah.ac.id`) berbasis standar **OAuth 2.0 + OpenID Connect (OIDC) + PKCE (`S256`)**, lengkap dengan **JWKS Verification**, **Refresh Token Rotation**, **RP-Initiated Global Logout**, **MFA Guard**, serta **App-to-App REST API Client**.
 
 ---
 
