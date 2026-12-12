@@ -1,0 +1,50 @@
+{
+    "name": "pustipd/laravel-sso",
+    "description": "Official Laravel OAuth 2.0, OpenID Connect (OIDC + PKCE), and App-to-App SDK for SSO V2 UIN Raden Fatah Palembang.",
+    "version": "1.0.0",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "sso",
+        "oauth2",
+        "oidc",
+        "pkce",
+        "uin-raden-fatah",
+        "pustipd"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "PUSTIPD UIN Raden Fatah Palembang",
+            "homepage": "https://radenfatah.ac.id"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "firebase/php-jwt": "^6.4|^7.0",
+        "guzzlehttp/guzzle": "^7.2",
+        "illuminate/auth": "^10.0|^11.0|^12.0",
+        "illuminate/cache": "^10.0|^11.0|^12.0",
+        "illuminate/contracts": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0",
+        "illuminate/routing": "^10.0|^11.0|^12.0",
+        "illuminate/support": "^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pustipd\\SsoUinrf\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Pustipd\\SsoUinrf\\SsoUinrfServiceProvider"
+            ],
+            "aliases": {
+                "SsoUinrf": "Pustipd\\SsoUinrf\\Facades\\SsoUinrf"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
